@@ -1,1 +1,1 @@
-Welcome to the spring-statemachine wiki!
+Contains various docs to maintain a project.
