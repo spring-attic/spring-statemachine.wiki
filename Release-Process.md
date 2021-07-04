@@ -4,10 +4,10 @@ Release for a milestone or GA is done via GitHub Actions. Process is mostly auto
 ## Doing a Release
 
 ### Release Milestone
-tbd
+Generally speaking release process is to pick `Release GA` workflow and execute it manually with a particular branch.
 
 ### Release GA
-tbd
+Generally speaking milestone process is to pick `Release Milestone` workflow and execute it manually with a given `milestone version` as `M1`, `RC1`, etc and with a particular branch.
 
 ## When Things Go Wrong
 When things didn't go as planned this is a section to read. As there's many points where things may fail, we need to choose if to manually continue to finish release tasks or revert and restart whole release process. This depends on where release failed and sometimes it's easier to manually complete rather than revert and re-do.
