@@ -12,7 +12,7 @@ tbd
 ## When Things Go Wrong
 When things didn't go as planned this is a section to read. As there's many points where things may fail, we need to choose if to manually continue to finish release tasks or revert and restart whole release process. This depends on where release failed and sometimes it's easier to manually complete rather than revert and re-do.
 
-### Clean GitHub tabs/repos
+### Clean GitHub tags/repos
 If release process pushed a build branch and a tag, these needs to be removed before next release attempt is made as next push would fail.
 
 For example during backporting GH release things into older branches mistakes were made and we resulted:
