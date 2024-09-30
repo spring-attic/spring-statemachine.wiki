@@ -4,10 +4,10 @@ Release for a milestone or GA is done via GitHub Actions. Process is mostly auto
 ## Doing a Release
 When release is requested via GitHub workflow dispatch, things are generally speaking automated but what comes for a promotion between staging repos into milestone/release repos and sync to central, workflows will ask manual approval to continue. This is a stop having a person doing a release to do manual checks before committing particular release.
 
-### Release Milestone
-Generally speaking release process is to pick `Release GA` workflow and execute it manually with a particular branch.
-
 ### Release GA
+Generally speaking release process is to pick `Release GA` workflow and execute it manually with a particular branch. You need to manually update `gradle.properties` for next snapshot version.
+
+### Release Milestone
 Generally speaking milestone process is to pick `Release Milestone` workflow and execute it manually with a given `milestone version` as `M1`, `RC1`, etc and with a particular branch.
 
 ## When Things Go Wrong
